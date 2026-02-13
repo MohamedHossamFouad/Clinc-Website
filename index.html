@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elevating Dental Care - Experience premium dental services in a luxury setting.">
+    <title>Luxe Dental Clinic - Premium Dental Care</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="glass-nav">
+        <div class="container nav-container">
+            <a href="#" class="logo">LUXE DENTAL</a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#about" data-i18n="nav_about">About</a></li>
+                    <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                    <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button id="lang-toggle" class="text-btn" aria-label="Toggle Language">AR</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <!-- ... (Hero content stays the same) ... -->
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <h1 class="hero-title fade-in-up">Elevating Dental Care</h1>
+                <p class="hero-subtitle fade-in-up delay-1">Experience world-class treatment in a sanctuary of luxury.</p>
+                <a href="#contact" class="btn-luxury fade-in-up delay-2" data-i18n="book_apt">Book Appointment</a>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about" class="section about-section">
+            <div class="container about-container">
+                <div class="about-image scroll-reveal left">
+                    <!-- Placeholder for About Image -->
+                    <div class="img-placeholder"></div> 
+                </div>
+                <div class="about-text scroll-reveal right">
+                    <h2 class="section-title" data-i18n="about_title">The Art of Dentistry</h2>
+                    <p class="section-desc" data-i18n="about_desc">
+                        We believe that a smile is the ultimate accessory. Our clinic combines cutting-edge technology with a spa-like atmosphere to provide an unparalleled dental experience. From routine checkups to complex cosmetic makeovers, we are dedicated to perfection.
+                    </p>
+                    <ul class="feature-list">
+                        <li><span class="check-icon">✓</span> State-of-the-art Technology</li>
+                        <li><span class="check-icon">✓</span> Internationally Trained Specialists</li>
+                        <li><span class="check-icon">✓</span> Personalized Treatment Plans</li>
+                    </ul>
+                    <a href="#about" class="btn-text" data-i18n="learn_more">Learn More &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal up">
+                    <h2 data-i18n="services_title">Our Curated Services</h2>
+                    <p data-i18n="services_subtitle">Comprehensive care tailored to your unique needs.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card scroll-reveal up delay-1">
+                        <div class="icon-box">🦷</div>
+                        <h3 data-i18n="srv_cosmetic">Cosmetic Dentistry</h3>
+                        <p data-i18n="srv_cosmetic_desc">Veneers, whitening, and smile design for a flawless look.</p>
+                    </div>
+                    <div class="service-card scroll-reveal up delay-2">
+                        <div class="icon-box">🛡️</div>
+                        <h3 data-i18n="srv_implants">Dental Implants</h3>
+                        <p data-i18n="srv_implants_desc">Permanent solutions for missing teeth with natural aesthetics.</p>
+                    </div>
+                    <div class="service-card scroll-reveal up delay-3">
+                        <div class="icon-box">✨</div>
+                        <h3 data-i18n="srv_ortho">Orthodontics</h3>
+                        <p data-i18n="srv_ortho_desc">Invisalign and braces for a perfectly aligned smile.</p>
+                    </div>
+                     <div class="service-card scroll-reveal up delay-4">
+                        <div class="icon-box">🔬</div>
+                        <h3 data-i18n="srv_general">General Care</h3>
+                        <p data-i18n="srv_general_desc">Routine checkups, hygiene, and preventative treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Counters -->
+        <section class="section counters-section">
+            <div class="container counters-grid">
+                <div class="counter-item">
+                    <h3 class="counter" data-target="5000">0</h3>
+                    <p data-i18n="ctr_patients">Happy Patients</p>
+                </div>
+                <div class="counter-item">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p data-i18n="ctr_years">Years Experience</p>
+                </div>
+                <div class="counter-item">
+                    <h3 class="counter" data-target="25">0</h3>
+                    <p data-i18n="ctr_awards">Awards Won</p>
+                </div>
+                <div class="counter-item">
+                    <h3 class="counter" data-target="100">0</h3>
+                    <p data-i18n="ctr_doctors">Doctors</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal up">
+                    <h2 data-i18n="gallery_title">Smile Gallery</h2>
+                    <p data-i18n="gallery_desc">Real results from our real patients.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item scroll-reveal up delay-1" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf4722e12?auto=format&fit=crop&q=80&w=600" alt="Smile Transformation 1">
+                        <div class="gallery-overlay"><span class="plus-icon">+</span></div>
+                    </div>
+                    <div class="gallery-item scroll-reveal up delay-2" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600" alt="Smile Transformation 2">
+                        <div class="gallery-overlay"><span class="plus-icon">+</span></div>
+                    </div>
+                    <div class="gallery-item scroll-reveal up delay-3" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80&w=600" alt="Clinic Interior">
+                        <div class="gallery-overlay"><span class="plus-icon">+</span></div>
+                    </div>
+                    <div class="gallery-item scroll-reveal up delay-4" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=600" alt="Dental Equipment">
+                        <div class="gallery-overlay"><span class="plus-icon">+</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal up">
+                    <h2 data-i18n="testimonials_title">Patient Stories</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card scroll-reveal left">
+                        <div class="stars">★★★★★</div>
+                        <p>"Absolutely world-class experience. The team made me feel like royalty, and my smile has never looked better."</p>
+                        <h4>- Sarah Jenkins</h4>
+                    </div>
+                    <div class="testimonial-card scroll-reveal right delay-2">
+                        <div class="stars">★★★★★</div>
+                        <p>"State of the art facility with the kindest doctors. I actually look forward to my dental visits now."</p>
+                        <h4>- Ahmed Al-Fayed</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Footer -->
+        <section id="contact" class="section contact-section">
+            <div class="container contact-container">
+                <div class="contact-info scroll-reveal left">
+                    <h2 data-i18n="contact_title">Visit Us</h2>
+                    <p>123 Luxury Avenue, Jumeirah, Dubai</p>
+                    <p>+971 4 123 4567</p>
+                    <p>info@luxedental.com</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">LI</a>
+                    </div>
+                </div>
+                <div class="contact-map scroll-reveal right">
+                    <!-- Map Placeholder -->
+                    <div class="map-frame">Map View</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+            <span class="close-btn">&times;</span>
+            <img id="lightbox-img" src="" alt="Enlarged Image">
+        </div>
+
+        <!-- Float Buttons -->
+        <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.58 20 4 16.42 4 12C4 7.58 7.58 4 12 4C16.42 4 20 7.58 20 12C20 16.42 16.42 20 12 20ZM16.85 14.65C16.85 14.65 16.4 14.35 15.65 14C15.65 14 15.35 14.35 15.05 14.65C15.05 14.65 14.9 14.5 14.45 14.05C14.05 13.6 13.9 13.45 13.9 13.45C14.2 13.15 14.55 12.8 14.55 12.8C14.55 12.8 14.4 12.55 14.25 12.25C14.1 11.95 13.95 11.65 13.95 11.65C13.85 11.45 13.75 11.5 13.6 11.5C13.45 11.5 13.15 11.5 13 11.5C12.85 11.5 12.65 11.55 12.5 11.7C12.5 11.7 12 12.15 12 13.05C12 13.95 12.65 15.15 12.65 15.15C12.65 15.15 13.9 16.8 15.8 17.6C16.25 17.8 16.65 17.9 16.95 18C17.45 18.15 17.85 18.1 18.2 18.05C18.55 18 19.3 17.6 19.45 17.15C19.6 16.7 19.6 16.3 19.55 16.2C19.5 16.1 19.35 16.05 19.1 15.9L16.85 14.65Z"/></svg>
+        </a>
+        <button id="scrollToTop" class="scroll-top" aria-label="Scroll to Top">&uarr;</button>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">LUXE DENTAL</div>
+            <p data-i18n="footer_copy">&copy; 2026 Luxe Dental Clinic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
